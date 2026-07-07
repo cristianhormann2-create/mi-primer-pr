@@ -1,6 +1,6 @@
 import unittest
 
-from utils import add, is_palindrome, subtract
+from utils import add, is_palindrome, reverse_string, subtract
 
 
 class TestUtils(unittest.TestCase):
@@ -16,6 +16,10 @@ class TestUtils(unittest.TestCase):
         self.assertTrue(is_palindrome("ana"))
         self.assertTrue(is_palindrome("A man a plan a canal Panama"))
         self.assertFalse(is_palindrome("hello"))
+
+    def test_reverse_string(self):
+        self.assertEqual(reverse_string("hola"), "aloh")
+        self.assertEqual(reverse_string(""), "")
 
 
 if __name__ == "__main__":
